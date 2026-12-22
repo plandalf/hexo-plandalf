@@ -1,0 +1,29 @@
+{
+  "name": "hexo-plandalf",
+  "version": "1.0.0",
+  "description": "Plandalf Buy buttons, Checkouts and Deadline timers",
+  "license": "MIT",
+  "repository": "github:plandalf/hexo-plandalf",
+  "keywords": [
+    "hexo",
+    "hexo-plugin",
+    "plandalf"
+  ],
+  "files": [
+    "*.js",
+    "*.mjs",
+    "!eslint.config.mjs",
+    "logo.png",
+    "CHANGELOG.md"
+  ],
+  "peerDependencies": {
+    "hexo": "^7 || ^8"
+  },
+  "scripts": {
+    "test": "node --test test.cjs",
+    "lint": "eslint *.js *.cjs *.mjs"
+  },
+  "devDependencies": {
+    "eslint": "^10.0.0"
+  }
+}
