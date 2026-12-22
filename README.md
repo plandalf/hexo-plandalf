@@ -6,10 +6,10 @@ The browser loads Plandalf’s script at `https://<host>/js/plandalf-sdk.js` asy
 
 ## Install
 
-Use Hexo 7.0.0 through 8.x. Remove any separate Plandalf script tag. Install version 1.0.0 from the GitHub release.
+Use Hexo 7.0.0 through 8.x. Remove any separate Plandalf script tag.
 
 ```sh
-npm install https://github.com/plandalf/hexo-plandalf/releases/latest/download/hexo-plandalf-1.0.0.tgz
+npm install hexo-plandalf
 ```
 
 Hexo loads the package from dependencies. Add this to _config.yml.
